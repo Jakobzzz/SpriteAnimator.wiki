@@ -1,4 +1,4 @@
-# Quickstart Guide
+# Walkthrough
 
 1. Set a tile size for your sprite sheet
 2. Select a sprite sheet from the sprite sheet browser
